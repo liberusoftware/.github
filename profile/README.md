@@ -18,9 +18,9 @@ Open-source applications and reusable modules for personal, business and enterpr
 
 ## About Liberu
 
-Liberu Software is an open-source software organisation building reusable applications, frameworks, libraries, and development tools across a broad range of technologies. Our ecosystem spans PHP and Laravel, Filament, Livewire, Inertia.js, React, Vue.js, Next.js, Nuxt, React Native, Expo, Flutter, Dart, and Node.js.
+Liberu Software is an open-source software organisation building reusable applications, frameworks, libraries, and development tools across a broad range of technologies. Our ecosystem spans PHP and Laravel, Laravel Rust (Rust/Axum), Laravel Go (Go/`net/http`), Filament, Livewire, Inertia.js, React, Vue.js, Next.js, Nuxt, React Native, Expo, Flutter, Dart, and Node.js.
 
-We develop modular, scalable, and maintainable software for web, mobile, and backend applications. From Laravel-powered platforms and administration panels to modern JavaScript frontends, cross-platform mobile applications, APIs, and Composer packages, our projects provide developers and businesses with flexible foundations for building modern digital solutions.
+We develop modular, scalable, and maintainable software for web, mobile, and backend applications. From PHP Laravel, Laravel Rust, and Laravel Go platforms and administration panels to modern JavaScript frontends, cross-platform mobile applications, APIs, and reusable packages, our projects provide developers and businesses with flexible foundations for building modern digital solutions.
 
 Our focus is on open-source collaboration, reusable architecture, clean code, and practical development standards. We aim to make high-quality software accessible to individuals, development teams, and businesses, without locking essential capabilities behind proprietary platforms. Our projects are designed for personal and commercial use under the MIT License wherever applicable, with source code, architecture, and documentation openly available for the community to inspect, adapt, extend, and improve.
 
@@ -30,13 +30,15 @@ Liberu is supported by commercial software development, application integration,
 
 ## Choose a presentation
 
-Start with a Boilerplate foundation for a new application, or choose a product repository from the catalogs below. Laravel hosts own domain rules and authorization. Independent web and device applications integrate through reviewed APIs.
+Start with a Boilerplate foundation for a new application, or choose a product repository from the catalogs below. Laravel, Laravel Rust, and Laravel Go hosts own domain rules and authorization. Independent web and device applications integrate through reviewed APIs.
 
 | Presentation | Boilerplate | Application boundary |
 | --- | --- | --- |
 | Laravel · Filament | [Start here](https://github.com/liberusoftware/project-boilerplate-laravel-filament) | PHP/Composer Laravel host with Filament panels |
 | Laravel · Inertia · Vue | [Start here](https://github.com/liberusoftware/project-boilerplate-laravel-inertia-vue) | Laravel routes and sessions with Vue pages over the Inertia protocol |
 | Laravel · Inertia · React | [Start here](https://github.com/liberusoftware/project-boilerplate-laravel-inertia-react) | Laravel routes and sessions with React pages over the Inertia protocol |
+| Laravel · Rust | [Start here](https://github.com/liberusoftware/project-boilerplate-laravel-rust) | Full-stack Rust (Axum/Tokio/SQLx) host reusing Liberu's Inertia 3 React/Vue frontend and optional `/api/v1` parity |
+| Laravel · Go | [Start here](https://github.com/liberusoftware/project-boilerplate-laravel-go) | Full-stack Go (`net/http`/Chi/pgx) host reusing Liberu's Inertia 3 React/Vue frontend and optional `/api/v1` parity |
 | Nuxt · Vue | [Start here](https://github.com/liberusoftware/project-boilerplate-nuxt-vue) | Independent Vue application with Nuxt server rendering and reviewed API integration |
 | Next.js · React | [Start here](https://github.com/liberusoftware/project-boilerplate-next-react) | Independent React application with explicit Next.js server/client boundaries |
 | React Native · Expo | [Start here](https://github.com/liberusoftware/project-boilerplate-mobile-react) | Native iOS/Android application using React Native and Expo |
@@ -69,26 +71,26 @@ The Dart desktop and mobile families use Flutter native hosts with Dart applicat
 
 ### Laravel applications
 
-Choose Filament for administrative panels, or Inertia with Vue/React for Laravel-owned page routes and sessions.
+Choose Filament for administrative panels, Inertia with Vue/React for PHP Laravel-owned page routes and sessions, or Laravel Rust and Laravel Go for self-contained compiled Rust (Axum/Tokio/SQLx) and Go (`net/http`/Chi/pgx) hosts that reuse Liberu's Inertia 3 React/Vue frontends.
 
-| Project | Laravel · Filament | Laravel · Inertia · Vue | Laravel · Inertia · React |
-| --- | --- | --- | --- |
-| Boilerplate | [Repository](https://github.com/liberusoftware/project-boilerplate-laravel-filament) | [Repository](https://github.com/liberusoftware/project-boilerplate-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-boilerplate-laravel-inertia-react) |
-| Accounting ERP | [Repository](https://github.com/liberusoftware/project-accounting-erp-laravel-filament) | [Repository](https://github.com/liberusoftware/project-accounting-erp-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-accounting-erp-laravel-inertia-react) |
-| Automation | [Repository](https://github.com/liberusoftware/project-automation-laravel-filament) | [Repository](https://github.com/liberusoftware/project-automation-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-automation-laravel-inertia-react) |
-| Billing | [Repository](https://github.com/liberusoftware/project-billing-laravel-filament) | [Repository](https://github.com/liberusoftware/project-billing-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-billing-laravel-inertia-react) |
-| Browser Game | [Repository](https://github.com/liberusoftware/project-browser-game-laravel-filament) | [Repository](https://github.com/liberusoftware/project-browser-game-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-browser-game-laravel-inertia-react) |
-| CMS | [Repository](https://github.com/liberusoftware/project-cms-laravel-filament) | [Repository](https://github.com/liberusoftware/project-cms-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-cms-laravel-inertia-react) |
-| Control Panel | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-filament) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-inertia-react) |
-| CRM | [Repository](https://github.com/liberusoftware/project-crm-laravel-filament) | [Repository](https://github.com/liberusoftware/project-crm-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-crm-laravel-inertia-react) |
-| Ecommerce | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-filament) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-inertia-react) |
-| Enterprise SAP | [Repository](https://github.com/liberusoftware/project-enterprise-sap-laravel-filament) | [Repository](https://github.com/liberusoftware/project-enterprise-sap-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-enterprise-sap-laravel-inertia-react) |
-| Genealogy | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-filament) | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-inertia-react) |
-| Liberu Platform | [Repository](https://github.com/liberusoftware/project-liberu-official-laravel-filament) | [Repository](https://github.com/liberusoftware/project-liberu-official-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-liberu-official-laravel-inertia-react) |
-| Maintenance | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-filament) | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-inertia-react) |
-| Music DAW | [Repository](https://github.com/liberusoftware/project-music-daw-laravel-filament) | [Repository](https://github.com/liberusoftware/project-music-daw-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-music-daw-laravel-inertia-react) |
-| Real Estate | [Repository](https://github.com/liberusoftware/project-real-estate-laravel-filament) | [Repository](https://github.com/liberusoftware/project-real-estate-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-real-estate-laravel-inertia-react) |
-| Social Network | [Repository](https://github.com/liberusoftware/project-social-network-laravel-filament) | [Repository](https://github.com/liberusoftware/project-social-network-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-social-network-laravel-inertia-react) |
+| Project | Laravel · Filament | Laravel · Inertia · Vue | Laravel · Inertia · React | Laravel · Rust | Laravel · Go |
+| --- | --- | --- | --- | --- | --- |
+| Boilerplate | [Repository](https://github.com/liberusoftware/project-boilerplate-laravel-filament) | [Repository](https://github.com/liberusoftware/project-boilerplate-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-boilerplate-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-boilerplate-laravel-rust) | [Repository](https://github.com/liberusoftware/project-boilerplate-laravel-go) |
+| Accounting ERP | [Repository](https://github.com/liberusoftware/project-accounting-erp-laravel-filament) | [Repository](https://github.com/liberusoftware/project-accounting-erp-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-accounting-erp-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-accounting-erp-laravel-rust) | [Repository](https://github.com/liberusoftware/project-accounting-erp-laravel-go) |
+| Automation | [Repository](https://github.com/liberusoftware/project-automation-laravel-filament) | [Repository](https://github.com/liberusoftware/project-automation-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-automation-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-automation-laravel-rust) | [Repository](https://github.com/liberusoftware/project-automation-laravel-go) |
+| Billing | [Repository](https://github.com/liberusoftware/project-billing-laravel-filament) | [Repository](https://github.com/liberusoftware/project-billing-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-billing-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-billing-laravel-rust) | [Repository](https://github.com/liberusoftware/project-billing-laravel-go) |
+| Browser Game | [Repository](https://github.com/liberusoftware/project-browser-game-laravel-filament) | [Repository](https://github.com/liberusoftware/project-browser-game-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-browser-game-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-browser-game-laravel-rust) | [Repository](https://github.com/liberusoftware/project-browser-game-laravel-go) |
+| CMS | [Repository](https://github.com/liberusoftware/project-cms-laravel-filament) | [Repository](https://github.com/liberusoftware/project-cms-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-cms-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-cms-laravel-rust) | [Repository](https://github.com/liberusoftware/project-cms-laravel-go) |
+| Control Panel | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-filament) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-rust) | [Repository](https://github.com/liberusoftware/project-control-panel-laravel-go) |
+| CRM | [Repository](https://github.com/liberusoftware/project-crm-laravel-filament) | [Repository](https://github.com/liberusoftware/project-crm-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-crm-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-crm-laravel-rust) | [Repository](https://github.com/liberusoftware/project-crm-laravel-go) |
+| Ecommerce | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-filament) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-rust) | [Repository](https://github.com/liberusoftware/project-ecommerce-laravel-go) |
+| Enterprise SAP | [Repository](https://github.com/liberusoftware/project-enterprise-sap-laravel-filament) | [Repository](https://github.com/liberusoftware/project-enterprise-sap-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-enterprise-sap-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-enterprise-sap-laravel-rust) | [Repository](https://github.com/liberusoftware/project-enterprise-sap-laravel-go) |
+| Genealogy | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-filament) | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-rust) | [Repository](https://github.com/liberusoftware/project-genealogy-laravel-go) |
+| Liberu Platform | [Repository](https://github.com/liberusoftware/project-liberu-official-laravel-filament) | [Repository](https://github.com/liberusoftware/project-liberu-official-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-liberu-official-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-liberu-official-laravel-rust) | [Repository](https://github.com/liberusoftware/project-liberu-official-laravel-go) |
+| Maintenance | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-filament) | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-rust) | [Repository](https://github.com/liberusoftware/project-maintenance-laravel-go) |
+| Music DAW | [Repository](https://github.com/liberusoftware/project-music-daw-laravel-filament) | [Repository](https://github.com/liberusoftware/project-music-daw-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-music-daw-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-music-daw-laravel-rust) | [Repository](https://github.com/liberusoftware/project-music-daw-laravel-go) |
+| Real Estate | [Repository](https://github.com/liberusoftware/project-real-estate-laravel-filament) | [Repository](https://github.com/liberusoftware/project-real-estate-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-real-estate-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-real-estate-laravel-rust) | [Repository](https://github.com/liberusoftware/project-real-estate-laravel-go) |
+| Social Network | [Repository](https://github.com/liberusoftware/project-social-network-laravel-filament) | [Repository](https://github.com/liberusoftware/project-social-network-laravel-inertia-vue) | [Repository](https://github.com/liberusoftware/project-social-network-laravel-inertia-react) | [Repository](https://github.com/liberusoftware/project-social-network-laravel-rust) | [Repository](https://github.com/liberusoftware/project-social-network-laravel-go) |
 
 ### Independent web applications
 
@@ -148,6 +150,8 @@ Existing Filament repositories retain their product implementations. The other p
 
 ![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-13-FF2D20?logo=laravel&logoColor=white)
+![Laravel Rust](https://img.shields.io/badge/Laravel%20Rust-Edition%202024-000000?logo=rust&logoColor=white)
+![Laravel Go](https://img.shields.io/badge/Laravel%20Go-Go%201.24%2B-00ADD8?logo=go&logoColor=white)
 ![Filament](https://img.shields.io/badge/Filament-5-FDAE4B)
 ![Livewire](https://img.shields.io/badge/Livewire-4-FB70A9)
 ![Inertia](https://img.shields.io/badge/Inertia-3-9553E9)
@@ -161,7 +165,7 @@ Existing Filament repositories retain their product implementations. The other p
 ![Dart](https://img.shields.io/badge/Dart-3.13-0175C2?logo=dart&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-26-5FA04E?logo=nodedotjs&logoColor=white)
 
-These badges describe the application foundations' supported technology families. Exact resolved versions live in each repository's lockfiles: the current web/mobile starters use React 19.3, Vue 3.5, Next.js 16.4, Nuxt 4.6, Expo 58 with React Native 0.88, and Flutter 3.47 with Dart 3.13. Existing application manifests remain authoritative during upgrades.
+These badges describe the application foundations' supported technology families. Exact resolved versions live in each repository's lockfiles: the current web/mobile starters use React 19.3, Vue 3.5, Next.js 16.4, Nuxt 4.6, Expo 58 with React Native 0.88, and Flutter 3.47 with Dart 3.13, while the Laravel Rust (Rust Edition 2024, Axum/Tokio/SQLx) and Laravel Go (Go 1.24+, `net/http`/Chi/pgx) full-stack tracks pin their toolchains in `rust-toolchain.toml` and `go.mod` and reuse Liberu's Inertia 3 React/Vue frontends. Existing application manifests remain authoritative during upgrades.
 
 ## Modules and contribution
 
@@ -169,7 +173,7 @@ Browse the [capability module catalogs](https://github.com/liberusoftware/docume
 
 Application templates and project skeletons use the `project-` prefix. Reusable module repositories use `module-`.
 
-Applications compose independent modules. PHP packages use Composer, JavaScript/TypeScript libraries use npm, and Dart/Flutter packages use pub metadata. Reuse canonical owners and keep deployment, application IDs and registry package identities separate from repository names.
+Applications compose independent modules. PHP packages use Composer, Rust crates use Cargo, Go packages use Go modules, JavaScript/TypeScript libraries use npm, and Dart/Flutter packages use pub metadata. Reuse canonical owners and keep deployment, application IDs and registry package identities separate from repository names.
 
 Start with the [architecture](https://github.com/liberusoftware/documentation/blob/main/architecture/README.md), [module guidance](https://github.com/liberusoftware/documentation/blob/main/architecture/MODULES.md) and [contribution standards](https://github.com/liberusoftware/documentation/blob/main/standards/CONTRIBUTING.md). New presentation packages remain skeletons until their contracts, consumer builds and meaningful journeys are verified. Repository creation does not publish a package to a registry.
 
@@ -177,13 +181,15 @@ Start with the [architecture](https://github.com/liberusoftware/documentation/bl
 
 ## Reusable module foundations
 
-Application templates use `project-`; independent reusable modules use `module-`. Start capability packages from the matching module foundation and preserve their independent Composer, npm or pub metadata. These templates expose extension points; they do not implement product workflows.
+Application templates use `project-`; independent reusable modules use `module-`. Start capability packages from the matching module foundation and preserve their independent Composer, Cargo, Go module, npm or pub metadata. These templates expose extension points; they do not implement product workflows.
 
 | Presentation | Module foundation | Package tool |
 | --- | --- | --- |
 | Laravel · Filament | [module-boilerplate-filament](https://github.com/liberusoftware/module-boilerplate-filament) | Composer |
 | Laravel · Inertia · Vue | [module-boilerplate-vue-inertia](https://github.com/liberusoftware/module-boilerplate-vue-inertia) | npm |
 | Laravel · Inertia · React | [module-boilerplate-react-inertia](https://github.com/liberusoftware/module-boilerplate-react-inertia) | npm |
+| Laravel · Rust | [module-boilerplate-laravel-rust](https://github.com/liberusoftware/module-boilerplate-laravel-rust) | Cargo (reuses Inertia npm UI) |
+| Laravel · Go | [module-boilerplate-laravel-go](https://github.com/liberusoftware/module-boilerplate-laravel-go) | Go modules (reuses Inertia npm UI) |
 | Nuxt · Vue | [module-boilerplate-nuxt](https://github.com/liberusoftware/module-boilerplate-nuxt) | npm |
 | Next.js · React | [module-boilerplate-nextjs](https://github.com/liberusoftware/module-boilerplate-nextjs) | npm |
 | React Native · Expo | [module-boilerplate-react-native](https://github.com/liberusoftware/module-boilerplate-react-native) | npm |
